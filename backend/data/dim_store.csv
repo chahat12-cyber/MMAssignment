@@ -1,0 +1,19 @@
+store_id,store_name,region,city
+1,Delhi Central Store,North,Delhi
+2,Chandigarh Central Store,North,Chandigarh
+3,Jaipur Central Store,North,Jaipur
+4,Bengaluru Central Store,South,Bengaluru
+5,Chennai Central Store,South,Chennai
+6,Hyderabad Central Store,South,Hyderabad
+7,Mumbai Central Store,West,Mumbai
+8,Pune Central Store,West,Pune
+9,Ahmedabad Central Store,West,Ahmedabad
+10,Kolkata Central Store,East,Kolkata
+11,Bhubaneswar Central Store,East,Bhubaneswar
+12,Patna Central Store,East,Patna
+13,Bhopal Central Store,Central,Bhopal
+14,Indore Central Store,Central,Indore
+15,Nagpur Central Store,Central,Nagpur
+16,Guwahati Central Store,Northeast,Guwahati
+17,Imphal Central Store,Northeast,Imphal
+18,Goa Pop-up Store,West,Panaji

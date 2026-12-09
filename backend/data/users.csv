@@ -1,0 +1,5 @@
+username,password,role,region
+admin,admin123,admin,
+north_mgr,north123,regional_manager,North
+south_mgr,south123,regional_manager,South
+west_mgr,west123,regional_manager,West
